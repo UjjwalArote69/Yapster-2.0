@@ -319,6 +319,9 @@ Every push to `main` redeploys both sides. Secrets live only in the Render and V
 
 ## Contributing
 
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and commit conventions.
+
 1. Pick an issue. The [Starter pack](https://github.com/UjjwalArote69/Yapster-2.0/milestone/1) issues are small and each has a "How to solve it" comment with the exact files and a test to write.
 2. Branch from `main`: `feat/<short-name>` or `fix/<short-name>`. Commit messages look like `feat(talk): …` or `fix(api): …`.
 3. Add or update a test with every change: API tests in `api/tests` (the LLM is faked in `conftest.py`), web flows in `web/tests` (the API is mocked in `mockApi.ts`).
